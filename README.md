@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Muhammad Saad</h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Muhammad%20Saad&fontSize=52&fontColor=00e5c3&fontAlignY=42&desc=AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20Deep%20Learning&descSize=18&descAlignY=63" width="100%" alt="Muhammad Saad banner" />
+  <img src="./banner.svg" width="100%" alt="Muhammad Saad, dark AI robot banner" />
 </p>
 
 <p align="center">

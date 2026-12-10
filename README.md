@@ -1,34 +1,73 @@
 <h1 align="center">Hi 👋, I'm Muhammad Saad</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=SaadKhawer&fontSize=50&fontColor=00d4ff&animation=twinkling&fontAlignY=35&desc= %20AI%20Engineer%20%7C%20 %20Machine%20Learning%20%7C%20 %20Deep%20Learning&descAlignY=58&descSize=18" />
-</p>
-
-<h3 align="center">🚀 AI/ML Engineer | Full-Stack Developer | Builder of Intelligent Systems</h3>
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=SaadKhawer&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Muhammad%20Saad&fontSize=52&fontColor=00e5c3&fontAlignY=42&desc=AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20Deep%20Learning&descSize=18&descAlignY=63" width="100%" alt="Muhammad Saad banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=AI+%2F+ML+Engineer;LLM+%26+Agentic+AI+Builder;Full+Stack+Developer;Turning+Ideas+Into+Real+AI+Products" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=00E5C3&center=true&vCenter=true&width=600&lines=AI+%2F+ML+Engineer;LLM+%26+Agentic+AI+Builder;Full+Stack+Developer;Turning+Ideas+Into+Real+AI+Products" alt="typing animation" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SaadKhawer&label=Profile%20Views&color=0f9d8a&style=for-the-badge" alt="profile views" />
+  <a href="https://github.com/SaadKhawer?tab=followers"><img src="https://img.shields.io/github/followers/SaadKhawer?label=Followers&style=for-the-badge&color=0f9d8a&logo=github" alt="followers" /></a>
+  <a href="https://www.linkedin.com/in/SaadKhawer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0f9d8a?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:saadspam39@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-0f9d8a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
+<table>
+<tr>
+<td width="55%" valign="top">
+
 ## 🧠 About Me
 
-I am an AI/ML Engineer and Full-Stack Developer focused on building real-world intelligent systems.  
-My work spans across:
+I'm an **AI/ML Engineer** and **Full-Stack Developer** who enjoys turning ideas into working intelligent products, from model training to the interface people actually use.
 
-- 🤖 Machine Learning & Deep Learning models
-- 🧠 LLM-powered applications
-- ⚙️ Agentic AI systems
-- 🌐 End-to-end full-stack AI products
+My work spans:
 
-I believe in:
-- Clean & scalable architecture
+- 🤖 **Machine Learning & Deep Learning** models
+- 🧠 **LLM-powered** applications
+- ⚙️ **Agentic AI** systems
+- 🌐 **End-to-end full-stack** AI products
+
+**How I build:**
+
+- Clean and scalable architecture
 - Research-backed engineering
-- Shipping real, production-ready systems 🚀
+- Real, production-ready systems 🚀
+
+</td>
+<td width="45%" valign="top">
+
+## 💻 Quick Profile
+
+```typescript
+const saad = {
+  name: "Muhammad Saad",
+  role: "AI/ML Engineer",
+  location: "Pakistan",
+
+  building: [
+    "LLM Applications",
+    "Agentic AI Systems",
+    "Full-Stack AI Products",
+  ],
+
+  learning: [
+    "LLM Fine-tuning & RAG",
+    "Production MLOps",
+    "Vector Databases",
+  ],
+
+  openTo: "Collaborations",
+};
+```
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -220,7 +259,6 @@ Classic arcade-style game built from scratch.
 ---
 
 ## 🏆 Achievements & Certifications
-
 
 - 📜 15+ Certifications (Google, Stanford, IBM, Microsoft)
 - 🧪 Open-source contributor (sympy)
